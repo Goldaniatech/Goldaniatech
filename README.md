@@ -5,7 +5,7 @@
 
 Hello there 😎! I'm a **3D Software Developer**, **Computer Science Instructor**, **PhD in Semiotics**, and **Founder of Goldaniatech**.
 
-**Goldaniatech** is an urban fantasy action-adventure game, solo‑developed by me from scratch using **Blender**, **Unreal Engine** (Blueprints and C++), and other tools. 
+**Goldaniatech** is an urban fantasy action-adventure game, solo‑developed by me using **Blender**, **Unreal Engine** (Blueprints and C++), and other tools. 
 
 Explore a **teeny-tiny city** and its **amusement park**, fight **goofy creatures**, unlock **unique characters**, enjoy **side activities**, and invest in **properties** across the city.
 
